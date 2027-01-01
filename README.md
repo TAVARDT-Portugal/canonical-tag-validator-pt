@@ -91,4 +91,4 @@ Distribuido sob a Licenca MIT. Consulte o ficheiro LICENSE para detalhes complet
 
 ***
 
-© 2026 TAVARDT. Todos os direitos reservados.
+© 2027 TAVARDT. Todos os direitos reservados.
